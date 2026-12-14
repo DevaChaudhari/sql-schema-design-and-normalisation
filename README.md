@@ -2,6 +2,12 @@
 
 Taking data models from the conceptual level down to working SQL: an ERD turned into a MySQL schema, an EER model mapped to a relational schema, and two messy tables normalised step by step to 3NF.
 
+## Architecture
+
+![SQL Schema Design and Normalisation architecture](docs/architecture.png)
+
+From conceptual models to working MySQL: one physical schema, one EER mapping and two normalisations to 3NF.
+
 ## What I learnt / practised
 
 - **ERD to physical schema**: turning entities, relationships and optionality into `CREATE TABLE` statements with the right data types, primary keys, composite keys and foreign keys
